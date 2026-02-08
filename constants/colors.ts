@@ -1,0 +1,33 @@
+const Colors = {
+  midnight: '#1A0F0B',
+  midnightDeep: '#0D0705',
+  midnightLight: '#2A1A14',
+  midnightCard: '#1F1410',
+  gold: '#D4AF37',
+  goldLight: '#E8CC6E',
+  goldDim: '#A68929',
+  goldMuted: 'rgba(212, 175, 55, 0.15)',
+  goldBorder: 'rgba(212, 175, 55, 0.25)',
+  cream: '#F5E6C8',
+  creamDim: '#C4B496',
+  white: '#FFFFFF',
+  whiteAlpha: 'rgba(255, 255, 255, 0.08)',
+  whiteAlpha15: 'rgba(255, 255, 255, 0.15)',
+  whiteAlpha50: 'rgba(255, 255, 255, 0.5)',
+  glass: 'rgba(26, 15, 11, 0.85)',
+  glassBorder: 'rgba(212, 175, 55, 0.12)',
+  verified: '#4CAF50',
+  error: '#CF6679',
+  tabBar: '#120A07',
+  tabActive: '#D4AF37',
+  tabInactive: '#6B5B50',
+  light: {
+    text: '#F5E6C8',
+    background: '#1A0F0B',
+    tint: '#D4AF37',
+    tabIconDefault: '#6B5B50',
+    tabIconSelected: '#D4AF37',
+  },
+};
+
+export default Colors;
